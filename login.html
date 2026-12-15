@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body style="margin: 0;">
+
+    <div class="mx">
+        <div>
+            <img class="jj" src="./Frame 1618868121.png" alt="">
+        </div>
+        <div class="tr">
+            <div class="xxl">
+                <h2 style="font-weight: 600;">Welcome back!</h2>
+                <p>Don’t have an account? <span class="ho">Sign Up</span></p>
+            </div>
+
+            <div class="mnb">
+
+            </div>
+            <div>
+                <p class="zd">Email Address</p>
+                <input class="lo" type="text" placeholder="">
+            </div>
+            <div>
+                <p class="zd">Password</p>
+                <div class="password-field">
+                    <input class="lo" id="password" type="password" placeholder="">
+                    <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path class="eye-slash" d="M4 20 20 4"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="we">
+                <button class="ko">
+                    <p style="color: rgba(255, 255, 255, 1);"> Login</p>
+                </button>
+            </div>
+            
+            <p >Forgot Password?      <span class="ho"> Recover </span></p>
+            <div class="foo">
+                <div class="mni">
+                </div>
+                <div class="ka">
+                    <p style="margin-top: 4%; ">or</p>
+                </div>
+                <div class="mni">
+                </div>
+            </div>
+
+
+            <div class="gap">
+                <div>
+                    <button class="ss">
+                        <img src="./Google Icon.png" alt="">
+                        <p> Google</p>
+                    </button>
+                </div>
+                <div>
+                    <button class="ss">
+                        <img src="./Twitter Icon.png" alt="">
+                        <p> Twitter</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const passwordInput = document.getElementById("password");
+        const passwordToggle = document.querySelector(".password-toggle");
+        const eyeSlash = passwordToggle.querySelector(".eye-slash");
+
+        passwordToggle.addEventListener("click", () => {
+            const isVisible = passwordInput.type === "text";
+            passwordInput.type = isVisible ? "password" : "text";
+            passwordToggle.setAttribute("aria-label", isVisible ? "Show password" : "Hide password");
+            passwordToggle.setAttribute("aria-pressed", String(!isVisible));
+            eyeSlash.style.display = isVisible ? "none" : "block";
+        });
+    </script>
+</body>
+
+</html>

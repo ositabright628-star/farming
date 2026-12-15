@@ -1,0 +1,112 @@
+
+.lo{
+    width: 454px;
+    height: 56px;
+    border: 1px solid rgba(208, 213, 221, 1);
+    border-radius: 6px;
+}
+.jj{
+   width: 602px;
+     height:856.18px;
+}
+.password-field{
+    position: relative;
+    width: fit-content;
+}
+.password-field .lo{
+    padding-right: 44px;
+    box-sizing: border-box;
+}
+.password-toggle{
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    border: 0;
+    background: transparent;
+    color: #667085;
+    cursor: pointer;
+}
+.password-toggle svg{
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.password-toggle .eye-slash{
+    display: none;
+}
+.tr{
+    margin-left: 5%;
+    font-family: 'Inter';
+}
+.zd{
+    font-family: 'Inter';
+    font-weight: 500;
+    color: rgba(16, 25, 40, 1);
+}
+.we{
+  margin-top: 2.5%;
+}
+.mx{
+    display:flex ;
+}
+.mnb{
+    margin-top: 5%;
+}
+
+.ho{
+    color: rgba(47, 148, 92, 1);
+    font-weight: 600;
+}
+.ss{
+    width: 221px;
+    height: 56px;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    border-top: 4% rgba(240, 242, 245, 1);
+    align-items: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 1);
+    border-radius: 6px;
+    border: 1px solid rgba(208, 213, 221, 1);
+}
+.ko{
+    background: rgba(47, 148, 92, 1);
+    width: 454px;
+    height: 56px;
+    border: none;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.mni{
+   border-top: 1px solid rgba(240, 242, 245, 1);
+   width: 209px;
+   height: 1px;
+}
+.foo{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 10%;
+    margin-bottom: 10%;
+  
+}
+.xxl{
+    margin-top: 10%;
+}
+ 
+
+.gap{
+    display: flex;
+    gap: 3%;
+}
