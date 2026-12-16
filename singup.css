@@ -1,0 +1,65 @@
+.ll{
+    border-top:1px solid rgba(240, 242, 245, 1) ;
+    width: 209px;
+    height: 1px;
+}
+.mo{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.urp{
+    display: flex;
+}
+.jjs{
+    width: 602px;
+    height: 856.18px;
+}
+.ccr{
+    margin-top: 2.5%;
+    margin-bottom: 4%;
+}
+.tp{
+   font-family: Inter;
+   margin-left: 5%;
+}
+.uto{
+   display: flex;
+   gap: 10px;
+}
+.ls{
+    width: 454px;
+    height: 56px;
+    border-radius: 6px;
+    border: 1px solid rgba(208, 213, 221, 1);
+}
+.xxl{
+    margin-top: 10%;
+}
+.ass{
+    color:rgba(47, 148, 92, 1);
+}
+.asss{
+    color:rgba(47, 148, 92, 1);
+}
+.ss{
+    width: 221px;
+    height: 56px;
+    border-radius: 6px;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(208, 213, 221, 1);
+    background: rgba(255, 255, 255, 1);
+}
+.button{
+    background: rgba(47, 148, 92, 1);
+    width: 454px;
+    height: 56px;
+    border: 6px;
+    color: rgba(255, 255, 255, 1);
+}
